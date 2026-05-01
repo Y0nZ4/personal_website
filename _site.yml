@@ -1,0 +1,22 @@
+name: "personal-website"
+output_dir: "docs"
+
+navbar:
+  title: "Peicheng Ji"
+  left:
+    - text: "Home"
+      href: index.html
+    - text: "Resume"
+      href: resume.html
+    - text: "Projects"
+      href: projects.html
+  right:
+    - text: "GitHub"
+      href: https://github.com/Y0nZ4
+    - text: "Dashboard"
+      href: https://y0nz4.github.io/data555_dashboard/
+
+output:
+  html_document:
+    theme: flatly
+    css: styles.css

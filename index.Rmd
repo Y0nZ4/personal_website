@@ -1,0 +1,38 @@
+---
+title: "Home"
+---
+
+<div class="hero">
+<h1>Peicheng Ji</h1>
+<p><strong>Biostatistics, bioinformatics and public health data analysis</strong></p>
+<p>I am a graduate student with experience in clinical data analysis, statistical modeling, data visualization, and public health research. My work focuses on using data to understand health outcomes and communicate results clearly for both technical and general audiences.</p>
+</div>
+
+## About Me
+
+I have experience working with R, SAS, Python, and data visualization tools for academic and applied projects. My recent work includes an interactive dashboard on blood pressure trends before and after Collaborative Care Model enrollment and a Python-based analysis of biomarker patterns in Hepatitis C treatment response.
+
+## Skills
+
+- Statistical analysis and modeling
+- Data cleaning and visualization
+- GitHub Pages
+- R, SAS, Python, and Excel for data analysis
+
+## Featured Work
+
+<div class="card-grid">
+
+<div class="project-card">
+<h3>Blood Pressure Trends Dashboard</h3>
+<p>An interactive dashboard examining systolic and diastolic blood pressure trends before and after CoCM enrollment.</p>
+<a class="button-link" href="https://y0nz4.github.io/data555_dashboard/" target="_blank">View Dashboard</a>
+</div>
+
+<div class="project-card">
+<h3>HCV Biomarker Analysis</h3>
+<p>A Python-based project analyzing treatment response and biomarker patterns among Egyptian patients with Hepatitis C virus.</p>
+<a class="button-link" href="projects.html">View Project Details</a>
+</div>
+
+</div>

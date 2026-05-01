@@ -1,0 +1,26 @@
+---
+title: "Projects"
+---
+
+## Graduate-Level Projects
+
+<div class="project-card">
+<h3>Blood Pressure Trends Before and After CoCM Enrollment</h3>
+
+<p>This project looked at systolic blood pressure (SBP) and diastolic blood pressure (DBP) changes among patients enrolled in the Collaborative Care Model program. I cleaned electronic health record data, organized blood pressure records by week before and after enrollment, and compared trends across age and race groups.</p>
+
+<p>The final dashboard allows users to interact with the plots and compare blood pressure patterns across different patient groups. This project shows my experience with data cleaning, longitudinal data organization, and health data visualization using R and R Markdown.</p>
+
+<a class="button-link" href="https://y0nz4.github.io/data555_dashboard/" target="_blank">View Dashboard</a>
+<a class="button-link" href="https://github.com/Y0nZ4/data555_dashboard" target="_blank">View GitHub Repository</a>
+</div>
+
+<div class="project-card">
+<h3>Treatment Response and Biomarker Patterns in Egyptian HCV Patients</h3>
+
+<p>This Python-based project analyzed clinical and lab data from Egyptian patients with Hepatitis C virus. I looked at how liver enzyme levels and viral RNA changed during treatment, and compared whether these patterns were different by BMI group, symptoms, and baseline liver condition.</p>
+
+<p>I also used ANOVA and multiple linear regression to check whether baseline patient information could predict treatment-related viral RNA levels. This project shows my ability to use Python for health data analysis, visualization, and simple statistical modeling.</p>
+
+<a class="button-link" href="hcv_biomarker_analysis.pdf" target="_blank">View Project Report</a>
+</div>
